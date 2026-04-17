@@ -8,6 +8,10 @@
 
 🤐 Soy una persona algo **introvertida** y no muy habladora al principio, pero cuando entro en confianza me expreso con más naturalidad.  
 ❄️ Además, soy una persona bastante **friolenta**, así que el abrigo nunca falta.
+💻 Lenguajes y herramientas que manejo:
+🔧 Por el momento, manejo el entorno de **Arduino**, el cual utilizo para realizar prácticas y proyectos básicos relacionados con la robótica y la automatización.  
+📈 Mi objetivo es **profundizar más en Arduino** y, a futuro, **aprender nuevos lenguajes y herramientas** que me permitan ampliar mis conocimientos y capacidades técnicas.
+
 
 ## 🎮 Hobbies
 
